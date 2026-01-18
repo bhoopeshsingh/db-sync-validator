@@ -1,0 +1,31 @@
+---
+# DB Sync Validator Configuration Template
+# Copy this file to config.yaml and update with your actual credentials
+
+source_database:
+  # Source database connection details (e.g., production Oracle RDS)
+  host: source-db.region.rds.amazonaws.com
+  port: 1521
+  service_name: ORCL
+  username: your_username
+  password: your_password
+
+target_database:
+  # Target database connection details (e.g., migrated Oracle RDS)
+  host: target-db.region.rds.amazonaws.com
+  port: 1521
+  service_name: ORCL
+  username: your_username
+  password: your_password
+
+# List of schemas to validate
+schemas:
+  - SCHEMA1
+  - SCHEMA2
+
+# Optional: Specify custom validation queries
+# custom_checks:
+#   - name: "Custom Row Count Check"
+#     description: "Check specific tables"
+#     query: "SELECT COUNT(*) FROM your_table"
+#     type: "exact_match"

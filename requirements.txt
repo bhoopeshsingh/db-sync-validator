@@ -1,0 +1,10 @@
+# Core dependencies
+oracledb>=1.0.0
+PyYAML>=6.0
+openpyxl>=3.0.0
+
+# Optional: Development dependencies
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=22.0.0
+# flake8>=5.0.0
