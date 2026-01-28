@@ -23,6 +23,22 @@ schemas:
   - SCHEMA1
   - SCHEMA2
 
+# Performance tuning: Enable parallel query for faster COUNT(*) operations
+# Recommended values: 4-16 depending on your database size and available CPUs
+# Use 0 or omit this parameter to disable parallel execution
+# Note: High values may impact database performance during peak hours
+parallel_degree: 4
+
+# Exclude specific tables from row count validation
+# Supports exact table names (SCHEMA.TABLE) or wildcard patterns with * or ...
+# Examples:
+#   - SCHEMA1.TEMP_TABLE            (exact match)
+#   - SCHEMA1.LOG_*                 (match all tables starting with LOG_)
+#   - SCHEMA1.MARKETING_DETAILS...  (match with anything after)
+# exclude_tables:
+#   - SCHEMA1.TEMP_DATA
+#   - SCHEMA1.LOG_*
+
 # Optional: Specify custom validation queries
 # custom_checks:
 #   - name: "Custom Row Count Check"
